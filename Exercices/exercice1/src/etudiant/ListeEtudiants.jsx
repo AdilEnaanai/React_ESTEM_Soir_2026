@@ -1,9 +1,9 @@
 import React, { useEffect } from 'react'
 import liste_etudiants from '../data/etudiants'
 import Etudiant from './Etudiant'
+import { EtudiantContext } from '../App'
 function ListeEtudiants() {
-    const [etudiants,setEtudiants]=React.useState([])
-
+   const {etudiants,setEtudiants}=React.useContext(EtudiantContext)
     useEffect(()=>{
        setEtudiants(liste_etudiants) 
     },[])
